@@ -22,7 +22,7 @@ jQuery(document).ready(function ($) {
     // Основные данные по участкам
     const locationData = {
         '267': { status: STATUS_SOLD, name: 'Модерн L', area: 8.98, price: '3592000', houseArea: 235, housePrice: 12957000, 'house-link': 'https://svoi12.ru/p/modernl/', image: '267.jpg' },
-        '235': { status: STATUS_HOUSE_BUILDING, name: 'Райт S', area: 6.49, price: '2920500', houseArea: 120, housePrice: 9650000, image: 'rites.jpg' },
+        '235': { status: STATUS_SOLD, name: 'Райт S', area: 6.49, price: '2920500', houseArea: 120, housePrice: 9650000, image: 'rites.jpg' },
         '277': { status: STATUS_SOLD, name: 'Сканди S+', area: 7.53, price: '3012000', houseArea: 140, housePrice: 11800000, 'house-link': 'https://svoi12.ru/p/scandisplus/', image: 'skandisplnew.jpg'},
         '285': { status: STATUS_HOUSE_BUILDING, name: 'Барн S', area: 9.18, price: '3672000', houseArea: 185, housePrice: 11400000, 'house-link': 'https://svoi12.ru/p/barnx/', image: 'barns.jpg' },
         '288': { status: STATUS_SOLD, name: 'Модерн S+', area: 8.74, price: '3496000', houseArea: 170, housePrice: 11320000, 'house-link': 'https://svoi12.ru/p/modernsplus/', image: 'modernsgar.jpg' },
@@ -49,7 +49,7 @@ jQuery(document).ready(function ($) {
         '239': { status: STATUS_SOLD, name: 'Барн М', area: 9.45, price: '4252500', houseArea: 200, housePrice: 12000000, 'house-link': 'https://svoi12.ru/p/barnm/', image: 'barnm.jpg'},
         '228': { status: STATUS_HOUSE_BUILDING, name: 'Райт S', area: 9.84, price: '3936000', houseArea: 140, housePrice: 9850000, 'house-link': 'https://svoi12.ru/p/rites/', image: '1006rites.jpg'},
         '229': { status: STATUS_HOUSE_BUILDING, name: 'Модерн S+', area: 9.31, price: '3724000', houseArea: 140, housePrice: 10000000, 'house-link': 'https://svoi12.ru/p/moderns/', image: 'modernspl.jpg'},
-        '236': { status: STATUS_HOUSE_BUILDING, name: 'Барн S', area: 8.26, price: '3717000', houseArea: 185, housePrice: 10700000, 'house-link': 'https://svoi12.ru/p/barnx/', image: 'barns.jpg'},
+        '236': { status: STATUS_SOLD, name: 'Барн S', area: 8.26, price: '3717000', houseArea: 185, housePrice: 10700000, 'house-link': 'https://svoi12.ru/p/barnx/', image: 'barns.jpg'},
         '238': { status: STATUS_RESERVED, name: 'Барн М', area: 9.45, price: '4252500', houseArea: 200, housePrice: 12200000, 'house-link': 'https://svoi12.ru/p/barnm/', image: 'barnm.jpg'},
         '219': { status: STATUS_HOUSE_BUILDING, name: 'Барн S', area: 9.34, price: '3736000', houseArea: 185, housePrice: 10700000, 'house-link': 'https://svoi12.ru/p/barnx/'},
         '227': { status: STATUS_HOUSE_BUILDING, name: 'Барн XS', area: 6.43, price: '2572000', houseArea: 90, housePrice: 8000000, 'house-link': 'https://svoi12.ru/p/barnxs/', image: 'barnxs.jpg'},
@@ -100,6 +100,7 @@ jQuery(document).ready(function ($) {
         '296': { status: STATUS_SOLD, name: '296'},
         '297': { status: STATUS_SOLD, name: '297'},
         '301': { status: STATUS_SOLD, name: '301'},
+        '234': { status: STATUS_FREE, name: '234'},
     };
 
     // Инфраструктура
